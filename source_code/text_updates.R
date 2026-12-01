@@ -6,7 +6,6 @@ project <- here()
 source(here(project, 'source_code/salmon_code.R'), echo = FALSE)
 
 ##########################
-####EXECUTIVE SUMMARY#####
 ##########################
 
 # Triggered if in date range OR if >5% of target species have entered

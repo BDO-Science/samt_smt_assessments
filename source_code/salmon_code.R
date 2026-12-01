@@ -828,8 +828,8 @@ sr_yoy_loss_perc <- if(sr_yoy_threshold > 0) {
   paste0(sprintf("%.2f", (sr_yoy_loss / sr_yoy_threshold) * 100), "%")
 } else { "0.00%" }
 
-# Calculate ITL comparison (0.5% per BiOp Table 184)
-sr_itl_val <- total_sr_jpe * 0.005  # 0.5% ITL per BiOp Table 184
+# # Calculate ITL comparison (0.5% per BiOp Table 184)
+# sr_itl_val <- total_sr_jpe * 0.005  # 0.5% ITL per BiOp Table 184 NOT CORRECT
 
 sr_loss_perc <- if(sr_threshold_val > 0) {
   paste0(sprintf("%.2f", (sr_loss_total / sr_threshold_val) * 100), "%")
