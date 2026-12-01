@@ -21,7 +21,7 @@ source("smelt_data_extraction.R")
 
 # Actions ---------------------
 first_flush_status = "relevant"
-first_flush_lfs_status = "not relevant"
+first_flush_lfs_status = "relevant"
 adult_ent_status = "not relevant"
 larval_ent_status = "not relevant"
 lfs_adult_ent_status = "not relevant"
@@ -56,8 +56,8 @@ narrative_text <-
 #   
 #   `r ds_ff_3`
 
-ds_ff_1 <- "Calendar dates for First Flush have not yet been met."
-ds_ff_2 <- "Not applicable."
+ds_ff_1 <- "No,  the 3-day average flow and turbidity at Freeport is 10,321 cfs and 6.71 FNU as of Nov 30,2026."
+ds_ff_2 <- "No, the conditions of First Flush are not imminent."
 ds_ff_3 <- "Not applicable."
 
 
@@ -83,14 +83,14 @@ ds_ff_3 <- "Not applicable."
 # 1. After the start of entrainment management, is JPF < 0, is daily average turbidity ≥ 12 FNU 
 #in the OMR corridor (stations OBI, HOL, and OSJ)? Has the average water temperature at Jersey Point or Rio Vista not exceeded 
 #53.6\(^{\circ}\)F (12\(^{\circ}\)C) for 3 consecutive days and/or has this action already been taken during WY 2026?
-ds_eval_1 <- "Entrainment management for smelts for WY 2026 offramped on 6/15/2026."
+ds_eval_1 <- "Entrainment management for smelts has not yet begun for WY2027."
 # "The adult Delta smelt entrainment action is not active and no action was taken in WY26. 
 # Temperature at Jersey Point exceeded the threshold on February 12th, 2025. Jersey
 # Point 3-day average temperature was 12.05°C on February 10th, 12.09°C on February 11th,
 # and 12.13°C on February 12th."
 
 # 2. What is the evidence for the onset of Delta smelt spawning?
-ds_eval_2 <- "Entrainment management for smelts for WY 2026 offramped on 6/15/2026."
+ds_eval_2 <- "ntrainment management for smelts has not yet begun for WY2027"
 # "Upstream migration for Delta smelt occurs between December and March and in response 
 # to “first flush” conditions (Sommer et al., 2011; Grimaldo et al. 2009; 2021). Historically, detections 
 # of ripe Delta smelt began in January and peaked in February and March and 
@@ -104,7 +104,7 @@ ds_eval_2 <- "Entrainment management for smelts for WY 2026 offramped on 6/15/20
 #12-station average turbidity is ≥12FNU in the South Delta, and PTM modeling indicates 
 #OMRI no more negative than -3500 cfs for at least 7 days would avoid ≥5% 
 #entrainment of the Delta smelt population at facilities after 30 dayst
-ds_eval_3 <- "Entrainment management for smelts for WY 2026 offramped on 6/15/2026."
+ds_eval_3 <- "Entrainment management for smelts has not yet begun for WY2027."
 # "The most recent 11-station average turbidity in the South Delta was 2.7 FNU on 
 # May 28, 2026 (station 918 could not be sampled due to bridge clearance issues). JPF may decrease to below 0 cfs
 # for some of this week. PTM results for this week for neutrally buoyant particles 
@@ -129,7 +129,6 @@ ds_eval_3 <- "Entrainment management for smelts for WY 2026 offramped on 6/15/20
 # LFS start of Entrainment mgmt
 #1. After December 1, is the cumulative water year salvage of age 1+ Longfin smelt approaching or exceeding 5% of the fall mid water trawl index plus one fish?
 
-
 # # Entrainment management season: text for assessment:
 # 1. If JPF < 0, what is the trajectory of annual loss of adult longfin smelt and is it likely to exceed 5% of the adult population estimate? Is South Delta entrainment expected to decrease due to a reduction in export pumping?
 #   
@@ -143,13 +142,13 @@ ds_eval_3 <- "Entrainment management for smelts for WY 2026 offramped on 6/15/20
 #   
 #   `r lfs_eval_3`
 
-lfs_start_1 <- "The Bay Study Age 1+ LFS Index has not yet been determined for WY 2027."
+lfs_start_1 <- "The Bay Study Age 1+ LFS Index has not yet been determined for WY 2027 and longfin salvage is 0."
 
 
 # 1. If JPF < 0, what is the trajectory of annual loss of adult longfin smelt 
 #and is it likely to exceed 5% of the adult population estimate? 
 #Is South Delta entrainment expected to decrease due to a reduction in export pumping?
-lfs_eval_1 <- "Entrainment management for smelts for WY 2026 offramped on 6/15/2026."
+lfs_eval_1 <- "Entrainment management for smelts has not yet begun for WY2027."
 # "JPF may decrease to < 0 cfs this week. No adult 
 # longfin smelt have been detected in salvage this water year and so conditions are not 
 # met for the adult longfin smelt entrainment protection action."
@@ -159,7 +158,7 @@ lfs_eval_1 <- "Entrainment management for smelts for WY 2026 offramped on 6/15/2
 #OMRI scenarios? Does Zone of Influence modeling show moderate to high changes 
 #in hydrodynamic footprint across different OMRI scenarios? Are these effects 
 #anticipated to cause a population decline?
-lfs_eval_2 <- "Entrainment management for smelts for WY 2026 offramped on 6/15/2026."
+lfs_eval_2 <- "Entrainment management for smelts has not yet begun for WY2027."
 # "JPF may decrease below 0 cfs this week. PTM and Zone of Influence modeling indicate 
 # a low risk of entrainment for the larval and juvenile Longfin smelt population. PTM results
 # for surface-oriented particles injected at Chipps Island show 0% entrainment for OMRI of -2,000,
