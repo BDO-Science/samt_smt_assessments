@@ -209,7 +209,7 @@ surv_lookup <- tibble(
   Hatchery     = c(rep("Feather River Hatchery", 7), rep("Coleman NFH", 4)),
   run          = c(rep("Spring", 7), rep("Late-Fall", 4)),
   WY           = c(2026, 2025, 2024, 2023, 2021, 2020, 2019, 2026, 2021, 2020, 2019), # maybe remove 2026, 11.5
-  survival_est = c(9.4, 40.5, 30.8, 40.6, 28.6, 26.8, 26.2, 11.5, 14.3, 60.4, 23.0)
+  survival_est = c(9.4, 40.5, 30.8, 40.6, 28.6, 26.8, 26.2, 8, 14.3, 60.4, 23.0)
 )
 
 # Calculate historical average survival rates
@@ -230,7 +230,7 @@ cnfh_survival_prop <- cnfh_survival / 100
 frfh_survival_prop <- frfh_survival / 100
 
 message("Using survival rates: Coleman Late-Fall = ", round(cnfh_survival, 1), 
-        "% (all years 2019-2021, 2027 from sr_hatchery_survival.csv), Feather River Spring = ", 
+        "% (all years 2019-2021, 2026 from sr_hatchery_survival.csv), Feather River Spring = ", 
         round(frfh_survival, 1), "% (all years from sr_hatchery_survival.csv)")
 
 # Apply survival rates to surrogate releases
