@@ -190,7 +190,8 @@ email[["To"]] <- paste(
   "ashamilton@usbr.gov",
   "tyang@usbr.gov",
   "lmccormick@usbr.gov",
-  "TWashburn@usbr.gov,",
+  "TWashburn@usbr.gov",
+  "tpatton@usbr.gov",
   sep = "; "
 )
 
