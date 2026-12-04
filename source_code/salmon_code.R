@@ -463,8 +463,8 @@ sh_stocked <- sum(releases$stocked, na.rm = TRUE) %>% prettyNum(big.mark = ",")
 sh_jpe <- sum(releases$jpe, na.rm = TRUE) %>% prettyNum(big.mark = ",")
 sh_survival <- paste0(round(mean(releases$survival, na.rm = TRUE)*100,0),'%')
 sh_clipped_threshold <- round(sum(releases$jpe, na.rm = TRUE) * 0.01,0)
-#n_releases <- nrow(releases)
-n_releases <- 0 # for now
+n_releases <- nrow(releases)
+#n_releases <- 0 # for now
 
 sh_clipped_loss_total <- loss_summary_table %>%
   select(hatchery_steelhead) %>%
