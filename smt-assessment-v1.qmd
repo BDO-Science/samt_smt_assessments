@@ -152,7 +152,7 @@ ggplot(ds_wy) +
 
 #### Environmental
 
-##### First Flush
+##### First Flush (5.3.1 Start of Entrainment Management)
 ```{r, echo = FALSE, results='asis'}
 if (first_flush_status != "relevant") {
   cat("- Not active\n") #change this text to show implementation dates when needed
@@ -172,7 +172,7 @@ knitr::include_graphics(here("smelt_figures/freeport_flow.png"))
 ```
 
 
-#### Real-time Assessment Thresholds
+#### Real-time Assessment Thresholds (5.3.2)
 
 
 ##### Adult Delta smelt
@@ -298,7 +298,7 @@ kable(lfs_recent_display)
 #| warning: false
 kable(
   lfs_detail %>% #could also do lfs_recent, but this is for wy totals
-    filter(date > ymd("2025-10-01"),
+    filter(date >= ymd("2026-10-01"),
            !is.na(life_stage)) %>% 
     group_by(source, region, life_stage) %>%
     summarize(total = sum(catch)) %>%
@@ -321,7 +321,7 @@ ggplot(lfs_wy) +
 
 #### Real-time Assessment Thresholds
 
-##### Start of Entrainment Management (Adult Longfin Smelt)
+##### Start of Entrainment Management (5.3.1 Adult Longfin Smelt)
 ```{r, echo = FALSE, results='asis'}
 if (first_flush_lfs_status != "relevant") {
   cat("- This action was not taken in WY26\n")
