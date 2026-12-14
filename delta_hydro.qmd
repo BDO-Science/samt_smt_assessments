@@ -43,7 +43,7 @@ mapList <- list.files(here(project, 'zoi_maps/'), full.names = TRUE)
 
 ### Operational and Regulatory Conditions
 
-The current controlling factor is Delta water quality.
+The current controlling factor is Delta water quality. The DCC gates are closed for migrating salmonid protections (5.2 Delta Cross Channel Gate Closures).
 
 ### Current Conditions
 
