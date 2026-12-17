@@ -247,9 +247,7 @@ if (larval_ent_status != "relevant") {
 
 - **Longfin smelt count:** `r lfs_adults_count_wy` adult, `r lfs_juveniles_count_wy` juvenile, and `r lfs_larvae_count_wy` larval longfin smelt have been detected this water year. See @tbl-lfs-recent-catch for recent detections, @fig-lfs-map for spatial distribution, and @fig-lfs-catch for temporal distribution.
 - **Longfin smelt salvage:** `r lfs_salvage_count` longfin smelt have been salvaged, and the cumulative seasonal salvage is `r lfs_cumsalvage`. 
-<!--
-- Include plot of cumulative longfin salvage? [Salvage plot code](https://github.com/BDO-Science/smt/tree/main/daily_longfin_salvage)
--->
+
 
 ```{r, echo = FALSE}
 #| label: "tbl-lfs-recent-catch"
